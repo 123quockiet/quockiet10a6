@@ -1,1 +1,0 @@
-# quockiet10a6
